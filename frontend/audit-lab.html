@@ -25,7 +25,11 @@
         </form>
         <p id="capture-status" role="status"></p>
         <div id="result" aria-live="polite"></div>
-        <label>采集记录 <select id="evidence-select"></select></label>
+        <div class="evidence-bar">
+          <label>采集记录 <select id="evidence-select"></select></label>
+          <button id="supplement" type="button" disabled>补办缺证</button>
+        </div>
+        <p class="hint">证据不完整（待核）时不能按 0 B 通过预算；补办只认领首轮缺证，不会把晚到的传输记到没有缺证的另一笔采集上。</p>
         <table>
           <caption>该次操作的实际资源请求</caption>
           <thead><tr><th scope="col">资源</th><th scope="col">发起方式</th><th scope="col">开始 ms</th><th scope="col">结束 ms</th><th scope="col">传输 B</th><th scope="col">响应体 B</th></tr></thead>

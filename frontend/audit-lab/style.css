@@ -13,3 +13,10 @@ caption { text-align: left; font-weight: 600; }
 th, td { border-bottom: 1px solid #e4ebf4; padding: 0.4rem; overflow-wrap: anywhere; }
 td:nth-child(n+3) { font-variant-numeric: tabular-nums; }
 [role="status"] { min-height: 1.5em; }
+.evidence-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-top: 0.75rem; }
+.hint { color: #567; font-size: 0.9rem; }
+.proof { margin: 0.4rem 0; color: #35506f; }
+.pending { color: #8a4b00; background: #fff6e6; border-left: 3px solid #d59020; padding: 0.35rem 0.6rem; }
+.warm { color: #1f6b45; background: #eef9f2; border-left: 3px solid #2f9361; padding: 0.35rem 0.6rem; }
+.supplement { color: #17498d; }
+tr.missing-row td { color: #8a4b00; background: #fffaf1; }

@@ -1,4 +1,8 @@
+import { noteModuleLoad } from '../timing.js'
+
 export const entryURL = import.meta.url
+
+noteModuleLoad(import.meta.url, '补丁验证')
 
 export async function inspect(detail) {
   const codes = ['兼容', '路径', '通过']

@@ -1,6 +1,9 @@
+import { noteModuleLoad } from '../timing.js'
 import { readBuildManifest } from './build-material.js'
 
 export const entryURL = import.meta.url
+
+noteModuleLoad(import.meta.url, '资源目录')
 
 export async function inspect(detail) {
   const { entryNames } = await import('./placement.js')

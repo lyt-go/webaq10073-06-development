@@ -1,4 +1,9 @@
+import { noteModuleLoad } from '../timing.js'
+
 export const entryURL = import.meta.url
+
+// 模块真正被求值才算本次发出了这个请求；热过的模块不会再次求值。
+noteModuleLoad(import.meta.url, '依赖图谱')
 
 export async function inspect(detail) {
   const shared = await import('./placement.js')

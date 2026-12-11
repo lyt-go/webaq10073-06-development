@@ -1,4 +1,7 @@
+import { noteModuleLoad } from '../timing.js'
 import { readBuildManifest } from './build-material.js'
+
+noteModuleLoad(import.meta.url, '图谱详情')
 
 export async function graphEdges() {
   const manifest = await readBuildManifest()
